@@ -1,6 +1,10 @@
 fx_version 'cerulean'
 game 'gta5'
+lua54 'yes'
 
+name 'kora_phoneshop'
+version '1.0.0'
+author 'Kora'
 description 'KORA phone shop MLO (Strawberry strip mall, sc1_11_mall2 corner unit) By kora Team'
 
 this_is_a_map 'yes'
