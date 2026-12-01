@@ -19,4 +19,4 @@ data_file 'DLC_ITYP_REQUEST' 'stream/map/phoneshop.ytyp'
 -- (reverb/room tone) crashed the b3889 client on load (c0000005), so it is left out until rebuilt.
 
 -- kora_qa: Gherkin test scenarios (converted legacy tests), see [kora]/kora_qa/README.md
-qa_feature 'tests/*.feature'
+qa_feature '.workspace/qa/*.feature'
